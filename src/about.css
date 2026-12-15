@@ -1,0 +1,15 @@
+/* The intro keeps its centred spot on the first screen. The text starts one screen
+   lower (an absolute box still extends the overlay's scroll area) and is reached by
+   scrolling. The mask fades it out under the fixed score bar while it scrolls past. */
+#overlay { mask-image: linear-gradient(transparent 96px, #000 120px); }
+.about { position: absolute; top: 100%; inset-inline: 24px; max-width: 64ch; padding-bottom: 180px; color: #b8c5cc; line-height: 1.6; }
+.about h2 { font-family: 'Barlow Condensed', Impact, sans-serif; font-size: 32px; line-height: 1.1; color: #edf0ee; margin: 0 0 16px; }
+.about p { margin: 0 0 14px; }
+.about a { color: #d5ae78; text-decoration: underline; }
+html[dir='rtl'] .about { line-height: 1.9; }
+@media (min-width: 768px) {
+  .about { inset-inline: 9vw; }
+}
+@media (min-width: 768px) and (min-height: 551px) {
+  #overlay { mask-image: linear-gradient(transparent 110px, #000 160px); }
+}
