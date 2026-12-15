@@ -44,6 +44,12 @@
         <p class="start-hint" id="start-hint" data-text="enter">Or press Enter</p>
         <p class="touch-hint" data-text="touchHint">Use the directions to fly. Hold Fire to shoot.</p>
       </section>
+      <section class="about" aria-labelledby="about-title"><h2 id="about-title">About the TIE Fighter game</h2>
+        <p>TIE Fighter is a free space shooter that you play in your web browser. You fly a TIE fighter on patrol, shoot down Rebel X-wings and try to hold your sector for as long as you can. There is nothing to install and no account to create. Your browser needs WebGL2, the graphics feature that draws the 3D ships. If the game does not start, turn on hardware acceleration in your browser settings.</p>
+        <p>To play, select Launch or press Enter. On a keyboard, fly with WASD or the arrow keys, hold Space to fire and press Esc to pause. On a phone or tablet, use the on-screen direction buttons and hold Fire. Before you launch, choose the TIE Fighter (two lasers) or the TIE Interceptor (four lasers).</p>
+        <p>Each X-wing you destroy scores 100 points. Bonus A-wings may weave past and score 200; they never shoot and never count as escapes. Your ship has three hull points, and every five kills repair it fully. The patrol ends when your hull reaches zero or three X-wings escape. Your best score and your Service record of ranks, medals and honors are saved in this browser.</p>
+        <p>TIE Fighter is made by <a href="https://cocode.dk/">cocode.dk</a> (Babak Bandpey) and is open source under the Apache-2.0 license; the code is on <a href="https://github.com/cocodedk/tie-fighter">GitHub</a>. A <a href="./fa/" lang="fa" hreflang="fa">Persian version</a> is also available.</p>
+      </section>
     </main>
     <dialog id="service-record" aria-labelledby="service-title">
       <div class="service-heading"><h2 id="service-title" data-career="service">Service record</h2>
@@ -76,10 +82,8 @@
       </div>
       <button class="fire-button" type="button" data-control="TouchFire" data-text="fire">Fire</button>
     </nav>
-    <!-- The game is a full-viewport canvas the flight code sizes from window.innerWidth/
-         innerHeight (src/world.js), so the family frame cannot take normal-flow header
-         space without breaking that math. Only the foot ships here, stacked with the
-         game's own footer bar in one fixed-bottom group. -->
+    <!-- The canvas fills the viewport and flight code sizes it from innerWidth/innerHeight
+         (src/world.js), so only the family foot ships, stacked with the game footer. -->
     <div class="frame-foot">
       <footer>
         <div class="controls"><span><kbd>WASD</kbd> / <kbd>↑↓←→</kbd> <span data-text="fly">Fly</span></span><span><kbd>Space</kbd> <span data-text="fire">Fire</span></span><span><kbd>Esc</kbd> <span data-text="pause">Pause</span></span></div>

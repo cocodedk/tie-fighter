@@ -5,6 +5,7 @@
 @import './career.css';
 @import './victory.css';
 @import './ship-select.css';
+@import './about.css';
 
 :root {
   color-scheme: dark;
